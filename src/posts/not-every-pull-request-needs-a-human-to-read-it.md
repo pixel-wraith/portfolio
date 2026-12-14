@@ -14,7 +14,7 @@ I know. Somewhere, a senior engineer just spilled their coffee.
 
 But let's be real for a second. AI is writing a LOT more of our code these days, and there's just too much volume for humans to review every single diff. Something has to give.
 
-In this post, I'm going to walk through how I handle this in my own software laboratory (what I like to call my software factory). We'll look at what sends a change back to a human, why one signal isn't enough, and how to start if you want to try this yourself.
+In this post, I'm going to walk through how I handle this in my own software laboratory (what I like to call my software factory because it's where I continuously experiment with new things). We'll look at what sends a change back to a human, why one signal isn't enough, and how to start if you want to try this yourself.
 
 Let's get into it!
 
@@ -24,13 +24,13 @@ I don't think the final read of every diff is necessary anymore. There's just to
 
 What we need instead are new mechanisms and process, so AI can escalate to a human where it's needed, and otherwise move forward without one.
 
-Humans still look at the changes that actually need a human. Everything else keeps moving.
+Humans still look at the changes that actually need a human. Everything else keeps moving. Like packages on an assembly line. Humans aren't inspecting every single package...that would be impossible! No, specific packages are flagged for human inspection where needed.
 
 ## Humans make mistakes too
 
 The first pushback I usually hear is "but AI makes mistakes!"
 
-Yep. It does. AI doesn't do it perfectly...but neither do humans. Plenty of bugs make it through human code review too.
+Yep. It sure does. AI doesn't do it perfectly...but neither do humans. Plenty of bugs make it through human code review too.
 
 Here's how I think about it. If a bug slips through on a low-risk change, my risk calculation already told me its impact would be small. That's within my tolerance for error. And with my AI pipeline, that bug can get fixed very quickly.
 
@@ -59,7 +59,7 @@ Any one of these means a person takes a look.
 
 ## Why you need more than one signal
 
-Someone pointed out on one of my posts that quiet breakage usually comes from small, boring diffs, not the scary ones. And they're right. The small, boring PRs are where big issues can slip in.
+Someone pointed out on one of my posts that quiet breakage usually comes from small, boring diffs, not the scary ones. And they're absolutely right. The small, boring PRs are where big issues can slip in.
 
 That's exactly why you can't lean on just one signal, like PR size, to decide what's risky. You need a lot of them, and you need to know which ones matter more than others.
 
@@ -67,7 +67,7 @@ That's exactly why you can't lean on just one signal, like PR size, to decide wh
 
 There's one more thing that matters a lot here...consistency.
 
-If you're letting a risk score decide what merges, you can't get a different score every time you check the same code. That's why Merge Lantern uses plain code to look for risk signals, so the same change gets the same score, every time.
+If you're letting a risk score decide what merges, you can't get a different score every time you check the same code. That's why Merge Lantern uses deterministic checks to look for risk signals, so the same change gets the same score, every time.
 
 ## How to start
 
