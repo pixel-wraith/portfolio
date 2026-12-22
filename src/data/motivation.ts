@@ -5,6 +5,12 @@ export type Motivation = {
 
 export const motivation: Motivation[] = [
     {
+        quote: 'One day, you\'ll realize you were never "too busy", you were just choosing other things.',
+    },
+    {
+        quote: 'One day, you\'ll realize you were never "too busy", you were just choosing other things.',
+    },
+    {
         quote: 'What you resist, you are stuck with. What you fear comes upon you.',
     },
     {
