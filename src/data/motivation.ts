@@ -5,7 +5,321 @@ export type Motivation = {
 
 export const motivation: Motivation[] = [
     {
-        quote: 'One day, you\'ll realize you were never "too busy", you were just choosing other things.',
+        quote: 'Your calendar reveals your real priorities.',
+    },
+    {
+        quote: 'Not everything requires your reaction. Silence is a response too.',
+    },
+    {
+        quote: 'You\'ll never regret investing in your health, learning, or relationships.',
+    },
+    {
+        quote: 'Burnout happens when you treat rest as a reward rather than a right.',
+    },
+    {
+        quote: 'Growth happens when you do things you feel unqualified to do.',
+    },
+    {
+        quote: 'You get 4,000 weeks if you\'re lucky — stop waiting.',
+    },
+    {
+        quote: 'Risk is always better than regrets.\n\nTake the risk or lost the chance.',
+    },
+    {
+        quote: 'Three types of players:\n\nPeople who play not to lose.\nPeople who play to win.\nPeople who play to play.\n\nThe people in the third bucket win the most.',
+        source: 'Alex Hormozi',
+    },
+    {
+        quote: 'All you need is a little delusion and audacity and you can seriously do anything in this life.',
+    },
+    {
+        quote: 'Take pictures of the shitty times. Be proud of them. They\'ll be part of the story you someday tell.',
+    },
+    {
+        quote: 'Never internalize feedback that fundamentally makes you unsure of who you are. Yes, be teachable and always look out for ways to improve. But understand that not everyone is qualified to provide you with the quality of feedback that\'s relevant to your growth.',
+    },
+    {
+        quote: 'If you have to think about a technique, you haven\'t done it enough.',
+        source: 'Norman Harris, Sensei',
+    },
+    {
+        quote: 'Most decisions don\'t need more information. They need a deadline. Set one and get to work.',
+        source: 'Leila Hormozi',
+    },
+    {
+        quote: 'You can\'t look at the competition and say you\'re going to do it better. You have to look at the competition and say you\'re going to do it differently.',
+        source: 'Steve Jobs',
+    },
+    {
+        quote: 'Your goals mean nothing if your habits remain the same.',
+    },
+    {
+        quote: 'You can get "good enough" at almost anything in 20 hours of focussed effort.\n\nThe problem is...most people spend a decade delaying the first hour.',
+        source: 'Alex Hormozi',
+    },
+    {
+        quote: 'Your life right now is a result of what you did a year ago. Your life a year from now will be a result of what you do right now.\n\nAct accordingly.',
+    },
+    {
+        quote: '',
+    },
+    {
+        quote: 'Don\'t build confidence.\n\nBuild evidence.\n\nConfidence comes as a result of evidence.\n\nNot the other way around.',
+    },
+    {
+        quote: 'You have to risk looking broke to get rich.\nYou have to risk looking weak to get strong.\nYou have to risk looking desperate t get loved.\n\nEgos hold back more dreams than failure and rejection ever will.',
+        source: 'Alex Hormozi',
+    },
+    {
+        quote: 'You don\'t need more sleep. You need a better reason to get out of bed.',
+        source: 'Alex Hormozi',
+    },
+    {
+        quote: 'It\'s never too late to start over. If you weren\'t happy with yesterday, try something different today. Don\'t stay stuck. do better.',
+        source: 'Alex Elle',
+    },
+    {
+        quote: 'The task isn\'t ruining your day. Resisting it is.',
+    },
+    {
+        quote: 'You can do it now, or keep thinking about it.',
+    },
+    {
+        quote: 'The task takes 5 minutes. Dreading it takes all day.',
+    },
+    {
+        quote: 'Don\'t focus on finishing. Focus on starting.',
+    },
+    {
+        quote: 'If you\'re thinking about it, you\'re already spending energy on it.',
+    },
+    {
+        quote: 'Walk like you just got the best news of your life. Talk like the world is listening. Move like life is designed in yoru favor. Energy is magnetic. And confidence bends reality. Some will call it arrogance. Others will say you\'re naive. But the people who believe good things happen to them? They\'re usually right.',
+    },
+    {
+        quote: 'Courage is not having the strength to go on; it\'s going on when you don\'t have the strength.',
+        source: 'Theodore Roosevelt',
+    },
+    {
+        quote: 'Thinking twice is wisdom. Thinking endlessly is anxiety.',
+    },
+    {
+        quote: 'Problems will always exist. Enjoy life as you solve them.',
+    },
+    {
+        quote: 'If you\'re going to overthink, overthink the best possibilities.',
+    },
+    {
+        quote: 'Your next move matters more than your last mistake.',
+    },
+    {
+        quote: 'You can\'t skip the hard part...it\'s what makes you grow.',
+    },
+    {
+        quote: 'Stop telling yourself you can\'t do it. Start telling yourself you haven\'t done it yet.',
+    },
+    {
+        quote: 'Just start. Even if it\'s with a dramatic sigh.',
+    },
+    {
+        quote: 'Congrats on your failure.\n\nMost people don\'t even try.',
+    },
+    {
+        quote: 'You\'ll never feel ready. Do it anyway.',
+    },
+    {
+        quote: 'Perfect doesn\'t exist, start messy.',
+    },
+    {
+        quote: 'Stop thinking about it — do it.',
+    },
+    {
+        quote: 'The real competition is your own bullshit habits.\n\nIt\'s easy to blame people, timing, luck, or circumstances, but that\'s not what\'s holding you back. The ream enemy is the shit you repeat every day without thinking. Sleeping, scrolling mindlessly, avoiding hard conversations, procrastinating until tomorrow. That\'s the stuff quietly ruining your progress. Yeah, it feels harmless in the moment, but over time it compounds into regret. Growth doesn\'t lose to talent or competition. It loses to comfort. Change starts when you stop fighting the world and start fixing your patterns. Replace excuses with structure. Replace chaos with intention. Because once your habits change, everything else follows. Beat those habits first, and suddenly the game isn\'t even close anymore.',
+    },
+    {
+        quote: 'Never apologize for being obsessed. Read all day. Work all night. Run for hours. Forget time exists. Be everywhere, but be a ghost. Turn off the world and create your own. Let craft become compulsion. Positive obsession is a gift, disguised as a curse.',
+    },
+    {
+        quote: 'Build your pace. Ignore the noise.',
+    },
+    {
+        quote: 'A focused late start beats a distracted early start.',
+    },
+    {
+        quote: 'Stop comparing your chapter 1 to their chapter 20.',
+    },
+    {
+        quote: 'It\'s important to remember that you\'re goals is to do well, not to convince other people that you\'re doing well.',
+    },
+    {
+        quote: 'Winners are:\n\n- paranoid about wasting time\n- allergic to average\n- unbothered by opinion\n- addicted to the build\n- unlikely to explain themselves\n\nYou don\'t find these people. You become one and they find you.',
+    },
+    {
+        quote: 'If your loved ones were kidnapped tomorrow and you had to double your business in 90 days...\n\nYou\'d double it in 30.\n\nYou\'ve got a lot more in the tank than you think you do.',
+        source: 'Alex Hormozi',
+    },
+    {
+        quote: 'Don\'t talk...Act.\nDon\'t say...Show.\nDon\'t promise...Prove.',
+    },
+    {
+        quote: 'You have enough time\n\n168 hours per week\n\n40 hours at work\n7 hours at the gym\n56 hours sleeping\n\n65 hours left\nStop wasting\nStart doing',
+    },
+    {
+        quote: 'Whose permission are you waiting for?! You\'re going to die...Go do your thing!',
+    },
+    {
+        quote: 'The bigger the goal, the longer the timeframe. The longer the timeframe, the fewer the people who compare. The fewer the people who compete, the easier it is to win.\n\nIf you want to win big, think long.',
+        source: 'Alex Hormozi',
+    },
+    {
+        quote: 'People underestimate the value of disappearing for 6 months into a cave to come back stronger.\n\nIt worked for Batman. It worked for Ironman. It\'ll work for you.\n\nExcept people won\'t accept it as normal.\n\nBut if you wanna be a superhero, you gotta do superhero shit.',
+        source: 'Alex Hormozi',
+    },
+    {
+        quote: 'Agressive with effort. Relaxed with outcome.',
+        source: 'Alex Hormozi',
+    },
+    {
+        quote: 'The irony of dreams is that you have to wake up, get out of bed, and face your nightmares to make them come true.\n\nNo one will slay your monsters for you.',
+        source: 'Alex Hormozi',
+    },
+    {
+        quote: 'Start where you are.\nUse what you have.\nDo what you can.',
+        source: 'Arthur Ashe',
+    },
+    {
+        quote: 'You know what\'s exciting? Poverty! Extremely exciting. Never a dull moment.',
+    },
+    {
+        quote: 'You\'ll figure out the right thing to do faster if you prioritize moving faster over being right.\n\nShip and fix works faster than debate and deliberate.',
+        source: 'Alex Hormozi',
+    },
+    {
+        quote: 'A small step after failure is still a step forward.',
+    },
+    {
+        quote: 'The world is not against you. Nor is it in your favor. It was never thinking of you.',
+        source: 'Marcus Aurelius',
+    },
+    {
+        quote: 'If you are distressed by anything external, the pain is not due to the thing itself, but to your estimate of it; and this you have the power to revoke at any moment.',
+        source: 'Marcus Aurelius',
+    },
+    {
+        quote: 'I did not conquer half the world by listening to men who had conquered nothing.',
+        source: 'Alexander the Great',
+    },
+    {
+        quote: 'A good man without strength is hoping that evil has mercy.',
+        source: 'Sun Tzu',
+    },
+    {
+        quote: 'Nature does not punish the evil. It punishes the weak.',
+        source: 'Nietzsche',
+    },
+    {
+        quote: 'He who works all day, has no time to make money.',
+        source: 'John Rockefeller',
+    },
+    {
+        quote: 'Observe how difficult it is to change yourself and you will understand how naive it is to try to change another person.',
+        source: 'Voltaire',
+    },
+    {
+        quote: 'Those who can\'t solve your problem don\'t need to know about it.',
+    },
+    {
+        quote: 'If in the other peron\'s place you would do better, try doing it in your own.',
+    },
+    {
+        quote: 'If you don\'t eliminate one lion a day, the next day there will be two.',
+    },
+    {
+        quote: 'Imagine a competitor you\'d never want to go against.\n\nFocused\nPersistent\nAlways learning\nAlways improving\nRelentless\nSays no to everything but that which make him stronger\n\nYou know what he looks like\nYou know how he acts\nYou know who he associated with\n\nGreat, now become him.',
+    },
+    {
+        quote: 'You have to do the details perfectly, and limit the number of details.',
+        source: 'Jack Dorsey, paraphrased by Alex Hormozi',
+    },
+    {
+        quote: 'Nobody wants to network with someone who needs something. Everyone wants to network with someone who has something. Build value before you build connections. Become interesting before you become interested. The best network strategy is being worth knowing.',
+    },
+    {
+        quote: 'Suffering is a choice. You can be cold, wet and miserable or you can cold and wet.',
+    },
+    {
+        quote: 'You\'re very hard to control when you\'re healthy. You\'re very hard to manipulate when you\'re clear. You\'re very hard to influence when you\'re sovereign.',
+    },
+    {
+        quote: 'You\'re going to die.\n\nAnd a few months later, no one will think about the risks you took or didn\'t take.\n\nWhat a waste to live your entire life to please people who will never think of you again. (Or ever to begin with)',
+    },
+    {
+        quote: 'When something is harder than you thought it would be, consider that the reward may also be better than you thought it would be too.\n\nJust because it\'s harder than you thought doesn\'t make it any less worth it.',
+    },
+    {
+        quote: 'The poor are addicted to entertainment.\n\nThe ambitious are adicted to information.\n\nThe rich are addicted to execution.',
+    },
+    {
+        quote: 'Every disciplined day is a deposit into a future you cannot yet see.',
+    },
+    {
+        quote: 'When they tell you that it\'s IMPOSSIBLE, remember at the entrance of NASA it says:\n\n"It is aerodynamically proven that, due to its size and weight, the bee cannot fly. But the bee doesn\'t know that."',
+    },
+    {
+        quote: 'Lazy people do a little work and think they should be winning. Winners work as hard as possible and still worry if they\'re being lazy.',
+    },
+    {
+        quote: 'If a decision isn\'t necessary, don\'t make it. Sometimes, doing nothing is the best move.',
+    },
+    {
+        quote: 'Your success is in your hands. Take responsibility, find solutions, and own the outcome.',
+    },
+    {
+        quote: 'Writing a problem down clearly is half the solution. Clarity = Power',
+    },
+    {
+        quote: 'The more you fear something happening, the more likely it is to occur. Stop feeding your fears.',
+    },
+    {
+        quote: 'A man who fears pain more than failure will taste both.',
+    },
+    {
+        quote: 'What a privelage it is to be exhausted by the work you once dreamed of.',
+    },
+    {
+        quote: 'If you want something you\'ve never had, you have to do something you\'ve never done.',
+    },
+    {
+        quote: 'Discipline isn\'t doing what you love. It\'s doing what you hate, on days you hate it, for the person you want to become.',
+    },
+    {
+        quote: 'Never be in a hurry; Do everything quietly and in a calm spirit.',
+        source: 'Marcus Aurelius',
+    },
+    {
+        quote: 'An inch of movement is better than a mile of intentions.',
+    },
+    {
+        quote: 'Wake up\n\nYou\'re alive. Act like it. Get up. Shower. Make the call. Send the text. Think bigger. Act today. This all ends. Why are you afraid? What are you waiting for? Go one more mike. Two more. Three. Ditch Netflix. Lose your phone. Escape to the forest. Be present in a world of distraction. Most people say "time flies". Don\'t let it.',
+    },
+    {
+        quote: 'You can, you should, and if you\'re brave enough to start, you will.',
+        source: 'Stephen King',
+    },
+    {
+        quote: 'Don\'t cling to a mistake just because you spent a lot fo time making it.',
+    },
+    {
+        quote: 'You can do almost anything. But you can\'t do everything.',
+    },
+    {
+        quote: 'Action creates motivation. Not the other way around.',
+    },
+    {
+        quote: 'If you don\'t schedule your priorities, someone else will.',
+    },
+    {
+        quote: 'You\'re not running out of time. You\'re not using it when it matters.',
     },
     {
         quote: 'One day, you\'ll realize you were never "too busy", you were just choosing other things.',
@@ -183,6 +497,7 @@ export const motivation: Motivation[] = [
     },
     {
         quote: 'You can get whatever you want in life with a clear direction, full conviction, and an iterative feedback loop.\n\nIf you\'re not making progress, figure out which one you lack.',
+        source: 'Alex Hormozi',
     },
     {
         quote: 'The key to success is playing the hand you were dealt like it was the hand that you wanted.',
@@ -1109,7 +1424,7 @@ export const motivation: Motivation[] = [
         quote: 'It\'s foolish to desire what you refuse to suffer for.',
     },
     {
-        quote: 'Action is the antidote to fear.',
+        quote: 'Action is the antidote to fear and anxiety.',
     },
     {
         quote: '90% of success is just not getting distracted.',
