@@ -4,6 +4,7 @@ description: "Ship faster, drop the \"slow stuff,\" and get with it or get left 
 date: "2026-12-29"
 tags: ["ai", "softwareengineering", "testing", "productivity"]
 slug: "building-fast-with-ai-here-are-the-rules-id-never-drop"
+cover: "https://images.wraithcode.io/2026-12/car-manufacturing-robots-1600.webp"
 published: true
 ---
 
